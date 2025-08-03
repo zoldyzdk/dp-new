@@ -1,0 +1,35 @@
+{
+  "kind": "singleType",
+  "collectionName": "custom_brandings",
+  "info": {
+    "singularName": "custom-branding",
+    "pluralName": "custom-brandings",
+    "displayName": "custom branding"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "default_logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "home_page_banner": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}
